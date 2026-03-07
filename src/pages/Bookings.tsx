@@ -22,10 +22,10 @@ const bookingSchema = z.object({
 type BookingForm = z.infer<typeof bookingSchema>;
 
 const budgetOptions = [
-  "$1,000 - $5,000",
-  "$5,000 - $10,000",
-  "$10,000 - $25,000",
-  "$25,000+",
+  "R1,000 - R5,000",
+  "R5,000 - R10,000",
+  "R10,000 - R25,000",
+  "R25,000+",
 ];
 
 const Bookings = () => {
@@ -64,7 +64,7 @@ const Bookings = () => {
               <span className="text-primary">Your Stage.</span>
             </h1>
             <p className="text-muted-foreground font-body text-lg mb-12">
-              Ready to book Music Moves Atoms for your event? Fill out the form
+              Ready to book Atomic Beats Studio for your event? Fill out the form
               below and we'll get back to you within 48 hours.
             </p>
           </FadeIn>
@@ -227,7 +227,7 @@ const Bookings = () => {
                   href="mailto:bookings@musicmovesatoms.com"
                   className="text-muted-foreground hover:text-primary transition-colors font-body"
                 >
-                  bookings@musicmovesatoms.com
+                  bookings@atomicbeatsstudios.com
                 </a>
               </div>
               <div className="flex items-center justify-center gap-6 mt-6">

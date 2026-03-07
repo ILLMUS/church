@@ -18,8 +18,8 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logo} alt="Music Moves Atoms" className="h-10 w-10 object-contain" />
-          <span className="font-heading text-lg text-foreground tracking-wider">MMA</span>
+          <img src={logo} alt="Atomic Beats Studios Logo" className="h-10 w-10 object-contain" />
+          <span className="font-heading text-lg text-foreground tracking-wider">AB Studios</span>
         </Link>
 
         {/* Desktop */}

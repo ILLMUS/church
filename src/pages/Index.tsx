@@ -98,7 +98,7 @@ const Index = () => {
               millions of streams, the energy never stops.
             </p>
             <p className="text-muted-foreground font-body leading-relaxed">
-              With a sound that bridges aggressive trap with introspective lyricism, MMA has carved 
+              With a sound that bridges aggressive trap with introspective lyricism, AB Studios has carved 
               out a lane that's impossible to ignore. The movement is real. The music proves it.
             </p>
           </FadeIn>
